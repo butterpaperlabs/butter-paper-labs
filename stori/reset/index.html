@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline'; connect-src https://dlouakhyfretjqzscndv.supabase.co; base-uri 'none'; form-action 'none'">
+<title>Reset your password: Stori</title>
+<meta name="description" content="Pick a new password for your Stori account.">
+<link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fbfbfa;
+    --surface: #ffffff;
+    --text: #0e0e11;
+    --muted: #6b6b76;
+    --faint: #a3a3ad;
+    --line: rgba(14, 14, 17, 0.08);
+    --link: #8a6414;
+    --bad: #b3261e;
+    --sans: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: "Geist Mono", ui-monospace, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --bg: #09090b;
+    --surface: #121216;
+    --text: #f4f4f6;
+    --muted: #9a9aa6;
+    --faint: #5e5e69;
+    --line: rgba(255, 255, 255, 0.08);
+    --link: #e5c158;
+    --bad: #ff8a80;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  [hidden] { display: none !important; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px 72px; }
+  .home {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 500;
+    font-size: 15px;
+    color: var(--text);
+    text-decoration: none;
+  }
+  .home i {
+    width: 20px;
+    height: 20px;
+    border-radius: 6px;
+    background: linear-gradient(135deg, #ff7a45, #ff4f8b 50%, #4f6bff);
+  }
+  .label {
+    margin-top: 56px;
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--faint);
+  }
+  h1 {
+    margin-top: 10px;
+    font-size: clamp(36px, 7vw, 52px);
+    font-weight: 500;
+    line-height: 1.05;
+    letter-spacing: -0.04em;
+  }
+  h1:focus { outline: none; }
+  p { margin-top: 12px; color: var(--muted); }
+  a { color: var(--link); text-decoration: none; overflow-wrap: anywhere; }
+  a:hover { text-decoration: underline; }
+  form { max-width: 420px; margin-top: 28px; }
+  label { display: block; font-size: 15px; font-weight: 500; }
+  input[type="email"], .password input {
+    width: 100%;
+    margin-top: 8px;
+    padding: 14px 16px;
+    font: inherit;
+    color: var(--text);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+  }
+  .password { position: relative; }
+  .password input { padding-right: 76px; }
+  .password button {
+    position: absolute;
+    right: 6px;
+    bottom: 6px;
+    padding: 8px 12px;
+    font: inherit;
+    font-size: 14px;
+    color: var(--muted);
+    background: none;
+    border: 0;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  .send {
+    width: 100%;
+    margin-top: 16px;
+    padding: 14px 20px;
+    font: inherit;
+    font-weight: 500;
+    color: var(--bg);
+    background: var(--text);
+    border: 0;
+    border-radius: 14px;
+    cursor: pointer;
+  }
+  .send:disabled { opacity: 0.5; cursor: default; }
+  :focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+  .hint { font-size: 14px; }
+  .bad { min-height: 1.65em; font-size: 15px; color: var(--bad); }
+  footer {
+    margin-top: 64px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+    font-size: 14px;
+    color: var(--faint);
+  }
+</style>
+</head>
+<body>
+<main>
+  <a class="home" href="../../"><i></i>Butter Paper Labs</a>
+  <p class="label"><a href="../" style="color:inherit">Stori</a></p>
+  <h1 id="title" tabindex="-1">Reset your password</h1>
+  <noscript><p>This page needs JavaScript. Turn it on, or write to us below.</p></noscript>
+
+  <form id="ask" hidden novalidate>
+    <p id="ask-words" style="margin:0 0 24px">Type the email you use for Stori and we’ll send you a link.</p>
+    <label for="email">Email</label>
+    <input id="email" type="email" autocomplete="email" autocapitalize="none" spellcheck="false" required>
+    <p class="bad" role="alert"></p>
+    <button class="send">Send the link</button>
+  </form>
+
+  <form id="change" hidden novalidate>
+    <label for="password">New password</label>
+    <div class="password">
+      <input id="password" type="password" autocomplete="new-password" minlength="8" required aria-describedby="rule">
+      <button type="button" id="show" aria-pressed="false">Show</button>
+    </div>
+    <p class="hint" id="rule">At least 8 characters.</p>
+    <p class="bad" role="alert"></p>
+    <button class="send">Save the password</button>
+  </form>
+
+  <p id="done" hidden></p>
+  <footer>Need a hand? <a href="mailto:butterpaperlabs@gmail.com?subject=Stori%20sign-in">butterpaperlabs@gmail.com</a></footer>
+</main>
+<script>
+(() => {
+  // Both are public, and in the app too. The password only ever goes there.
+  const SERVER = 'https://dlouakhyfretjqzscndv.supabase.co/auth/v1';
+  const KEY = 'sb_publishable_SAxzW7C_XvoogMNvFfAUQw_cOwIVVpa';
+  const $ = (id) => document.getElementById(id);
+  const title = $('title');
+
+  /** Asks the server, and throws its own code when it says no. */
+  async function ask(path, body, token, method = 'POST') {
+    let answer;
+    try {
+      answer = await fetch(SERVER + path, {
+        method,
+        headers: {
+          apikey: KEY,
+          'content-type': 'application/json',
+          ...(token ? { authorization: 'Bearer ' + token } : {}),
+        },
+        body: JSON.stringify(body),
+      });
+    } catch {
+      throw 'offline';
+    }
+    const said = await answer.json().catch(() => ({}));
+    if (!answer.ok) throw answer.status === 429 ? 'busy' : said.error_code || 'failed';
+    return said;
+  }
+
+  function show(id, words) {
+    for (const part of ['ask', 'change', 'done']) $(part).hidden = part !== id;
+    title.textContent = words;
+    title.focus();
+  }
+
+  const words = {
+    offline: 'No connection. Check your internet and try again.',
+    busy: 'That was a lot of tries. Wait a few minutes.',
+    weak_password: 'That password is easy to guess. Pick another one.',
+    same_password: 'That is the password you have now. Pick another one.',
+    failed: 'That did not work. Try again in a moment.',
+  };
+
+  /** Sends a form once at a time, and says under it what went wrong. */
+  function onSend(form, send) {
+    const bad = form.querySelector('.bad');
+    const button = form.querySelector('.send');
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      if (button.disabled) return;
+      bad.textContent = '';
+      button.disabled = true;
+      try {
+        const wrong = await send();
+        if (wrong) bad.textContent = wrong;
+      } catch (code) {
+        bad.textContent = words[code] || words.failed;
+      } finally {
+        button.disabled = false;
+      }
+    });
+  }
+
+  // The link in the email carries a code after the #, which browsers never send
+  // to the website itself. It works once, so it is only used on a tap: some mail
+  // apps open every link by themselves.
+  const link = new URLSearchParams(location.hash.slice(1));
+  let code = link.get('token_hash');
+  let token = link.get('type') === 'recovery' ? link.get('access_token') : null;
+
+  function used() {
+    code = token = null;
+    history.replaceState(null, '', location.pathname);
+    $('ask-words').textContent = 'A link works once, for an hour. Type your email and we’ll send a new one.';
+    show('ask', 'That link has run out');
+  }
+
+  onSend($('ask'), async () => {
+    const email = $('email').value.trim();
+    if (!$('email').checkValidity() || !email) return 'Type your whole email address.';
+    const back = location.origin + location.pathname;
+    await ask('/recover?redirect_to=' + encodeURIComponent(back), { email });
+    $('done').textContent = 'If ' + email + ' has a Stori account, a link is on its way. Look in spam too.';
+    show('done', 'Check your email');
+  });
+
+  onSend($('change'), async () => {
+    const password = $('password').value;
+    if (password.length < 8) return 'Use at least 8 characters.';
+    try {
+      if (!token) {
+        const session = await ask('/verify', { type: 'recovery', token_hash: code });
+        token = session.access_token;
+        if (!token) throw 'otp_expired';
+        // Used up now: nothing is left to find in the browser's history.
+        history.replaceState(null, '', location.pathname);
+      }
+      await ask('/user', { password }, token, 'PUT');
+    } catch (why) {
+      if (['otp_expired', 'bad_jwt', 'session_not_found', 'session_expired', 'user_not_found', 'validation_failed'].includes(why)) return used();
+      throw why;
+    }
+    // Nobody stays signed in here, or anywhere with the old password.
+    ask('/logout?scope=global', {}, token).catch(() => {});
+    token = code = null;
+    history.replaceState(null, '', location.pathname);
+    $('password').value = '';
+    $('done').textContent = 'Open Stori and sign in with your new password.';
+    show('done', 'Your password is changed');
+  });
+
+  $('show').addEventListener('click', () => {
+    const hidden = $('password').type === 'password';
+    $('password').type = hidden ? 'text' : 'password';
+    $('show').textContent = hidden ? 'Hide' : 'Show';
+    $('show').setAttribute('aria-pressed', hidden);
+  });
+
+  // Tapping a second link while this is still open only changes the #.
+  addEventListener('hashchange', () => location.reload());
+
+  if (code || token) show('change', 'Pick a new password');
+  else if (link.get('error_code') || link.get('error')) used();
+  else show('ask', 'Reset your password');
+})();
+</script>
+</body>
+</html>

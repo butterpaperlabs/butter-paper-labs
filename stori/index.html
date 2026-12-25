@@ -22,6 +22,7 @@
 <meta name="twitter:title" content="Stori">
 <meta name="twitter:description" content="Chat with AI characters who react to what you say and do. Collect treasures and letters, hear replies out loud, or make a character of your own. No ads.">
 <meta name="twitter:image" content="https://www.butterpaperlabs.com/assets/stori/share-card.jpg">
+<meta name="apple-itunes-app" content="app-id=6850724952">
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 <link rel="apple-touch-icon" href="../assets/stori-icon-512.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,8 +34,15 @@
   "@graph": [
     {
       "@type": "MobileApplication",
-      "name": "Stori",
-      "operatingSystem": "iOS, Android",
+      "name": "Stori: AI Character Stories",
+      "alternateName": "Stori",
+      "downloadUrl": "https://apps.apple.com/app/id6850724952",
+      "installUrl": "https://apps.apple.com/app/id6850724952",
+      "sameAs": [
+        "https://apps.apple.com/app/id6850724952"
+      ],
+      "datePublished": "2026-12-25",
+      "operatingSystem": "iOS 15.0 or later",
       "applicationCategory": "EntertainmentApplication",
       "offers": {
         "@type": "Offer",
@@ -98,6 +106,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Adults. You need to be 18 or over."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I download Stori?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Stori is on the App Store for iPhone, free to download, in most countries. It is not yet available in the EU, the UK, Iceland, Norway, Switzerland or mainland China. Android is coming to Google Play."
           }
         },
         {
@@ -695,7 +711,7 @@
       </ol>
     </nav>
 
-    <!-- When the app is live, make each .store a link to its store page (see pincam/). -->
+    <!-- When Stori is on Google Play, make that .store a link too. -->
     <header class="app-head">
       <div class="app-icon">
         <img src="../assets/stori-icon-512.png" alt="Stori app icon: a gold and a blue crescent around a small star" width="168" height="168">
@@ -705,10 +721,10 @@
         <p class="subtitle">AI characters who react to what you say and do.</p>
         <p class="by"><a href="../">Butter Paper Labs</a></p>
         <div class="stores">
-          <span class="store" aria-label="Coming soon to App Store">
+          <a class="store" href="https://apps.apple.com/app/id6850724952" aria-label="Download Stori on the App Store">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.03-2.6 2.13-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.12.94-3.93.94-.81 0-2.06-.92-3.39-.89-1.74.03-3.35 1.01-4.25 2.57-1.81 3.14-.46 7.79 1.3 10.34.86 1.25 1.89 2.65 3.24 2.6 1.3-.05 1.79-.84 3.36-.84 1.57 0 2.01.84 3.38.82 1.4-.02 2.28-1.27 3.13-2.52.99-1.45 1.4-2.85 1.42-2.92-.03-.01-2.72-1.04-2.75-4.15zM13.8 4.9c.71-.87 1.2-2.07 1.07-3.27-1.03.04-2.28.69-3.02 1.55-.66.77-1.24 2-1.09 3.18 1.15.09 2.32-.58 3.04-1.46z"/></svg>
-            <span><small>Coming soon to</small><strong>App Store</strong></span>
-          </span>
+            <span><small>Download on the</small><strong>App Store</strong></span>
+          </a>
           <span class="store" aria-label="Coming soon to Google Play">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.2 2.6c-.3.2-.5.6-.5 1.1v16.6c0 .5.2.9.5 1.1l9.2-9.4zM14.6 10.8l2.5-2.6L6.3 2.3zM14.6 13.2l-8.3 8.5 10.8-5.9zM18.4 8.9l-2.7 3.1 2.7 3.1 2.6-1.5c1-.6 1-2.6 0-3.2z"/></svg>
             <span><small>Coming soon to</small><strong>Google Play</strong></span>
@@ -816,6 +832,10 @@
           <p>Adults. You need to be 18 or over.</p>
         </details>
         <details>
+          <summary>Where can I download Stori?</summary>
+          <p>Stori is on the <a href="https://apps.apple.com/app/id6850724952">App Store</a> for iPhone, free to download, in most countries. It is not yet available in the EU, the UK, Iceland, Norway, Switzerland or mainland China. Android is coming to Google Play.</p>
+        </details>
+        <details>
           <summary>How do I delete my account?</summary>
           <p>In the app, open Account and choose Delete account. Your chats, characters and coins go for good. If you have a plan, cancel it in the App Store or Google Play too.</p>
         </details>
@@ -825,7 +845,7 @@
     <section class="section" id="support" aria-labelledby="support-title">
       <div class="band reveal">
         <h2 id="support-title">Need a hand?</h2>
-        <p>Write to us about a problem, a purchase or an idea, or to hear when Stori is out.</p>
+        <p>Write to us about a problem, a purchase or an idea, or to hear when Stori comes to Android.</p>
         <a class="btn" href="mailto:butterpaperlabs@gmail.com?subject=Stori">Email us</a>
       </div>
     </section>

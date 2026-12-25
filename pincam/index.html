@@ -1,1183 +1,143 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PinCam: GPS Camera &amp; Timestamp for Job Site Photo Proof</title>
-<meta name="description" content="Free GPS camera for iPhone. Stamp every photo and video with the address, GPS coordinates, a map, the date, time and weather, plus your note and logo. Made for contractors, inspectors and surveyors. No account.">
-<meta name="keywords" content="GPS camera, timestamp camera, job site photos, photo proof, construction photo app, inspection photos, geotag photos, location stamp camera, GPS map camera, photo with location and date, PinCam, Pin Cam">
-<link rel="canonical" href="https://www.butterpaperlabs.com/pincam/">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)">
-<meta name="apple-itunes-app" content="app-id=6824269525">
+---
+layout: app
+slug: pincam
+app: PinCam
+app_store_id: 6824269525
+title: "PinCam: GPS Camera & Timestamp for Job Site Photo Proof"
+full_name: "PinCam: GPS Camera & Timestamp"
+description: "Free GPS camera for iPhone. Stamp every photo and video with the address, GPS coordinates, a map, the date, time and weather, plus your note. Made for contractors, inspectors and surveyors. No account."
+share_alt: "PinCam on an iPhone: a building site photo stamped with its address, GPS coordinates, map and time"
+subtitle: "GPS Camera & Timestamp. Job site photo proof."
+status: "Now on the App Store."
+note: "Free to download. No account needed."
+category: "Photo &amp; Video, Business"
+schema_category: "MultimediaApplication"
+ios: "16.0"
 
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Butter Paper Labs">
-<meta property="og:url" content="https://www.butterpaperlabs.com/pincam/">
-<meta property="og:title" content="PinCam: GPS Camera &amp; Timestamp">
-<meta property="og:description" content="Job site photo proof: the address, GPS, map and time stamped on every photo and video, with your logo. No account, nothing uploaded.">
-<meta property="og:image" content="https://www.butterpaperlabs.com/assets/pincam/share-card.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="800">
-<meta property="og:image:alt" content="PinCam on an iPhone: a building site photo stamped with its address, GPS coordinates, map and time">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="PinCam: GPS Camera &amp; Timestamp">
-<meta name="twitter:description" content="Job site photo proof: the address, GPS, map and time stamped on every photo and video, with your logo.">
-<meta name="twitter:image" content="https://www.butterpaperlabs.com/assets/pincam/share-card.jpg">
+theme:
+  accent: "#6a5ae0"
+  accent_dark: "#8b7ef2"
+  glow: "106, 90, 224"
 
-<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
-<link rel="apple-touch-icon" href="../assets/pincam-icon-512.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+facts:
+  - ["Price", "Free", "No sign up"]
+  - ["Category", "Photo", "Photo &amp; Video"]
+  - ["Platform", "iOS", "iPhone"]
+  - ["Languages", "10", "Incl. Hindi and Thai"]
+  - ["Works offline", "Yes", "GPS needs no data"]
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://www.butterpaperlabs.com/#org",
-      "name": "Butter Paper Labs",
-      "url": "https://www.butterpaperlabs.com/",
-      "logo": "https://www.butterpaperlabs.com/assets/favicon.svg",
-      "email": "butterpaperlabs@gmail.com"
-    },
-    {
-      "@type": "MobileApplication",
-      "@id": "https://www.butterpaperlabs.com/pincam/#app",
-      "name": "PinCam: GPS Camera & Timestamp",
-      "alternateName": [
-        "PinCam",
-        "Pin Cam",
-        "PinCam GPS Camera"
-      ],
-      "url": "https://www.butterpaperlabs.com/pincam/",
-      "downloadUrl": "https://apps.apple.com/app/id6824269525",
-      "installUrl": "https://apps.apple.com/app/id6824269525",
-      "sameAs": [
-        "https://apps.apple.com/app/id6824269525"
-      ],
-      "softwareVersion": "1.0.0",
-      "datePublished": "2026-11-04",
-      "description": "PinCam is a GPS camera that stamps every photo and video with the address, GPS coordinates, a map, altitude, compass heading, date, time, weather and your own note, files them by saved job site, city and area, and works offline.",
-      "image": "https://www.butterpaperlabs.com/assets/pincam/share-card.jpg",
-      "applicationCategory": "MultimediaApplication",
-      "applicationSubCategory": "Business",
-      "operatingSystem": "iOS 16.0 or later",
-      "inLanguage": [
-        "en",
-        "hi",
-        "es",
-        "fr",
-        "pt-BR",
-        "ru",
-        "ko",
-        "vi",
-        "id",
-        "th"
-      ],
-      "isAccessibleForFree": true,
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD",
-        "category": "free"
-      },
-      "author": {
-        "@id": "https://www.butterpaperlabs.com/#org"
-      },
-      "publisher": {
-        "@id": "https://www.butterpaperlabs.com/#org"
-      },
-      "featureList": [
-        "Address, GPS coordinates and a map stamped on every photo and video",
-        "Date, time, altitude, GPS accuracy and true north compass heading",
-        "A note on the stamp, such as a job number",
-        "Saved job sites with their own address lines and gallery folder",
-        "Video with the stamp burned in",
-        "Temperature, wind and humidity on the stamp",
-        "Gallery sorted by saved site, city and area",
-        "Works offline with coordinates and time",
-        "Location saved in the photo's EXIF data",
-        "Stamp on the photo or in a strip below it",
-        "Your company name and logo on the stamp (PinCam Pro)",
-        "Ten languages"
-      ],
-      "keywords": "GPS camera, timestamp camera, job site photos, photo proof, geotag photos, location stamp",
-      "screenshot": [
-        "https://www.butterpaperlabs.com/assets/pincam/01-stamp.jpg",
-        "https://www.butterpaperlabs.com/assets/pincam/02-branding.jpg",
-        "https://www.butterpaperlabs.com/assets/pincam/03-sites.jpg",
-        "https://www.butterpaperlabs.com/assets/pincam/04-locations.jpg",
-        "https://www.butterpaperlabs.com/assets/pincam/05-video.jpg",
-        "https://www.butterpaperlabs.com/assets/pincam/06-languages.jpg"
-      ]
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://www.butterpaperlabs.com/pincam/#page",
-      "url": "https://www.butterpaperlabs.com/pincam/",
-      "name": "PinCam: GPS Camera & Timestamp for Job Site Photo Proof",
-      "isPartOf": {
-        "@type": "WebSite",
-        "name": "Butter Paper Labs",
-        "url": "https://www.butterpaperlabs.com/"
-      },
-      "about": {
-        "@id": "https://www.butterpaperlabs.com/pincam/#app"
-      },
-      "breadcrumb": {
-        "@id": "https://www.butterpaperlabs.com/pincam/#breadcrumb"
-      },
-      "inLanguage": "en"
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://www.butterpaperlabs.com/pincam/#breadcrumb",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Butter Paper Labs",
-          "item": "https://www.butterpaperlabs.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "PinCam",
-          "item": "https://www.butterpaperlabs.com/pincam/"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://www.butterpaperlabs.com/pincam/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is PinCam?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "PinCam is a GPS camera for iPhone, with Android to follow. Every photo and video you take is stamped with the address, GPS coordinates, a small map, the date and time, and, if you like, altitude, GPS accuracy, compass heading, the weather and a note of your own. Photos are then sorted by saved job site, city and area inside the app."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is PinCam free?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Everything a location and time stamp needs is free: the stamp, the note, one saved site, 8 MP photos and 1080p video. A small banner shows in the gallery, never on the camera. Quality extras such as satellite maps, 48 MP photos and 4K video can be unlocked for 2 hours by watching a short video, or for good with PinCam Pro. Your company name and logo and unlimited saved sites come with PinCam Pro: monthly, yearly with a 7-day free trial, or a one-time lifetime purchase."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I save my job sites?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Save a site once with a pin on the map, a radius and its own address lines, and pick it when you arrive. Photos taken there carry those address lines and are filed under the site's name. One saved site is free; PinCam Pro saves as many as you need."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does PinCam stamp videos too?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Switch to Video and the stamp is burned into the clip, frozen at the moment you started recording, with the location also written into the file. 1080p is free; 1080p at 60 fps and 4K come with PinCam Pro."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does PinCam work without internet?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. GPS works without a data connection, so offline photos are still stamped with coordinates, date and time. The map shows when its tiles are already cached, and the gallery looks up the address and files the photo by city as soon as you are back online."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does PinCam save the location in the photo's EXIF data?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Besides the visible stamp, PinCam writes GPS latitude, longitude, altitude, the camera's direction and the time into the photo's EXIF metadata, so Google Photos, Apple Photos and mapping tools can place it on a map."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I choose what appears on the stamp?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Switch the map, address, coordinates, altitude, GPS accuracy, date and time, compass heading and weather on or off, and add a one-line note such as a job number. Pick metric or imperial units, Celsius or Fahrenheit, decimal or degrees-minutes-seconds coordinates, and place the stamp on the photo or in a strip below it."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I add my company logo to the stamp?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, with PinCam Pro. Add your company's name above the address and your own logo to the badge on every photo. It is made for site reports, inspections and client work."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does PinCam track my location in the background?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. PinCam uses your location only while the camera is open on your screen. There is no account and your photos stay on your phone unless you choose to share them."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Where can I download PinCam?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "PinCam is on the App Store for iPhone, free to download, in most countries. It is not currently available in the EU or China mainland. Android comes next, on Google Play."
-          }
-        }
-      ]
-    }
-  ]
-}
-</script>
+preview:
+  title: "See it on an iPhone."
+  note: "Drawn from the app itself, with sample data."
+  video: { src: preview.mp4, poster: preview-poster.jpg, alt: "App preview: a stamped photo, a company name added, a saved site picked, the gallery and a video" }
+  shots:
+    - { src: 01-stamp.jpg, alt: "Photo proof, stamped on the spot: the viewfinder with the stamp and a note" }
+    - { src: 02-branding.jpg, alt: "Your company’s name and logo on the stamp" }
+    - { src: 03-sites.jpg, alt: "Every site in its own folder: the gallery grouped by saved site" }
+    - { src: 04-locations.jpg, alt: "Save each site once: the saved locations sheet" }
+    - { src: 05-video.jpg, alt: "Video, stamped too: recording a 16:9 clip" }
+    - { src: 06-languages.jpg, alt: "Speaks your language: the viewfinder and stamp in Hindi" }
 
-<style>
-  :root {
-    --bg: #fbfbfa;
-    --surface: #ffffff;
-    --text: #0e0e11;
-    --muted: #6b6b76;
-    --faint: #a3a3ad;
-    --line: rgba(14, 14, 17, 0.08);
-    --chip: rgba(14, 14, 17, 0.04);
+showcase:
+  label: "The stamp"
+  title: "Where, when and what it was like. On every photo."
+  text: "The stamp is part of the photo itself, so the proof travels with the picture wherever you send it."
+  image: stamped-photo.jpg
+  alt: "A bridge construction site photo stamped by PinCam with the address in Mission Bay, San Francisco, GPS coordinates, a map, the time, the temperature and the note Pier 3, rebar check"
+  legend:
+    - ["Address, or your saved site", "Street, area, city and postcode, looked up for you."]
+    - ["GPS coordinates and altitude", "Latitude, longitude and height above sea level."]
+    - ["A map of the spot", "A snapshot of where you stand, with a pin."]
+    - ["Date, time and direction", "When it was taken and which way the camera faced."]
+    - ["Your note", "One line of your own, like a job number."]
+    - ["Weather", "The temperature at that moment."]
 
-    --accent: #6a5ae0;
-    --accent-soft: rgba(106, 90, 224, 0.10);
-    --brand-a: #ff7a45;
-    --brand-b: #ff4f8b;
-    --brand-c: #4f6bff;
+about:
+  title: "A GPS camera that remembers the place for you."
+  text:
+    - "PinCam is a GPS camera for people who send photos as proof of their work. Every photo and video is stamped with where and when it was taken, then filed under the job site, city and area, so you can find it again in seconds."
+    - "It is made for contractors, inspectors, surveyors, installers and field teams, who all get asked the same two questions about a photo: where was this, and when? PinCam answers both on the picture itself."
+    - "Lost signal on a site or a mountain road? The photo is still stamped with coordinates, date and time."
+  highlights:
+    - "Address, GPS coordinates and map on every photo"
+    - "Date and time on every photo and video"
+    - "A note on the stamp, like a job number"
+    - "Saved job sites with their own folder"
+    - "Your company name and logo"
+    - "Works offline"
+    - "No account, no sign in"
+    - "Ten languages"
 
-    --sans: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-    --mono: "Geist Mono", ui-monospace, monospace;
+features:
+  title: "Everything a photo proof camera should do, done properly."
+  items:
+    - { icon: pin, title: "Address and GPS coordinates", text: "The street address, latitude, longitude and altitude, live as you walk." }
+    - { icon: clock, title: "Date and time stamp", text: "On the photo and in its metadata. Made for progress reports and proof of visit." }
+    - { icon: note, title: "A note on every photo", text: "One line of your own: a job number, a block, a floor, a defect." }
+    - { icon: site, title: "Saved job sites", text: "Save a site once, and its photos get their own folder." }
+    - { icon: video, title: "Video, stamped too", text: "Record clips with the stamp burned in." }
+    - { icon: map, title: "Map on every photo", text: "A map of your exact spot, with a pin." }
+    - { icon: compass, title: "True north compass", text: "See which way the camera was pointing." }
+    - { icon: gallery, title: "Gallery sorted by site", text: "Photos are grouped by site, city and area, automatically." }
+    - { icon: offline, title: "Works offline", text: "No signal? Photos are still stamped with coordinates, date and time." }
+    - { icon: exif, title: "Geotagged EXIF", text: "The location is saved inside the photo file as well." }
+    - { icon: language, title: "Speaks your language", text: "Ten languages, on the stamp too." }
+    - { icon: brand, title: "Your company name and logo", text: "Put your brand on every photo you send." }
 
-    --gutter: clamp(16px, 4vw, 40px);
-    --max: 1080px;
-    --radius: 28px;
-  }
+uses:
+  title: "Proof of where and when, for the work you do in the field."
+  items:
+    - ["Construction and site progress", "Daily site photos with the location, date and time on them."]
+    - ["Inspections and field service", "Show exactly where a meter, pole, pipe or panel was checked, and when."]
+    - ["Real estate and property", "Listing and survey photos with the address on every frame."]
+    - ["Delivery and proof of visit", "A geotagged, time stamped photo shows the job was done, at the right place."]
+    - ["Surveys, farming and NGOs", "Plot photos, crop checks and community visits with coordinates."]
+    - ["Insurance and claims", "Document damage with the address, time and weather that day."]
+    - ["Travel and road trips", "Every photo remembers the town, the street and the weather."]
+    - ["Hiking and outdoors", "Trailheads, summits and campsites with GPS coordinates and altitude."]
 
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #09090b;
-      --surface: #121216;
-      --text: #f4f4f6;
-      --muted: #9a9aa6;
-      --faint: #5e5e69;
-      --line: rgba(255, 255, 255, 0.08);
-      --chip: rgba(255, 255, 255, 0.05);
-      --accent: #8b7ef2;
-      --accent-soft: rgba(139, 126, 242, 0.14);
-    }
-  }
+steps:
+  title: "Add location and time to photos in three steps."
+  items:
+    - ["Open PinCam", "Allow the camera and location. The map, address and time appear live."]
+    - ["Set up your stamp", "Choose what it shows and add a note."]
+    - ["Shoot and share", "Send the stamped photo on WhatsApp, email or anywhere."]
 
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
+privacy:
+  title: "Your photos are yours."
+  items:
+    - ["No account", "No sign up, no sign in, no profile. Open the app and shoot."]
+    - ["Stays on your phone", "Photos and their locations are kept on your device."]
+    - ["Location only while open", "PinCam reads GPS only while the camera is on screen. Never in the background."]
+    - ["You choose what to share", "A photo leaves your phone only when you tap Share and pick where it goes."]
 
-  body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: var(--sans);
-    font-size: 17px;
-    line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
-    overflow-x: hidden;
-  }
+info:
+  - ["Languages", "English, Hindi, French, Russian, Korean, Portuguese (Brazil), Vietnamese, Indonesian, Spanish and Thai"]
+  - ["Licenses", "<a href=\"licenses/\">Open source notices</a>"]
+  - ["Weather data", "MET Norway, CC BY 4.0"]
 
-  a { color: inherit; text-decoration: none; }
-  p a, dd a, .faq a { color: var(--accent); }
-  p a:hover, dd a:hover, .faq a:hover { text-decoration: underline; }
+faq:
+  - q: "What is PinCam?"
+    a: "PinCam is a GPS camera for iPhone. Every photo and video you take is stamped with the address, GPS coordinates, a small map, the date and time and a note of your own, then sorted by job site, city and area."
+  - q: "Is PinCam free?"
+    a: "Yes. It is free to download and use, and the free version shows ads. PinCam Pro is an optional upgrade."
+  - q: "Does PinCam stamp videos too?"
+    a: "Yes. Switch to Video and the stamp is burned into the clip."
+  - q: "Does PinCam work without internet?"
+    a: "Yes. GPS works without a data connection, so offline photos are still stamped with coordinates, date and time."
+  - q: "Does PinCam save the location in the photo's EXIF data?"
+    a: "Yes. Besides the visible stamp, the location and time are saved in the photo file, so photo and mapping apps can place it on a map."
+  - q: "Can I add my company logo to the stamp?"
+    a: "Yes, with PinCam Pro. Your company's name and logo go on every photo."
+  - q: "Does PinCam track my location in the background?"
+    a: "No. PinCam uses your location only while the camera is open on your screen."
+  - q: "Where can I download PinCam?"
+    a: "On the <a href=\"https://apps.apple.com/app/id6824269525\">App Store</a> for iPhone. It is not in every country yet."
 
-  .wrap {
-    width: 100%;
-    max-width: var(--max);
-    margin: 0 auto;
-    padding: 0 var(--gutter);
-  }
+download:
+  title: "Get PinCam on your iPhone."
+  text: "Free on the App Store, no account needed."
 
-  /* ---------- Ambient gradient ---------- */
-  .aura {
-    position: absolute;
-    inset: 0 0 auto 0;
-    height: 720px;
-    overflow: hidden;
-    pointer-events: none;
-    z-index: 0;
-  }
-  .aura span {
-    position: absolute;
-    border-radius: 50%;
-    filter: blur(90px);
-    opacity: 0.4;
-  }
-  .aura .a1 { width: 480px; height: 480px; background: var(--accent); top: -220px; left: -6%; }
-  .aura .a2 { width: 420px; height: 420px; background: var(--brand-b); top: -200px; right: 4%; opacity: .25; }
-  .aura::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(to bottom, transparent 0%, var(--bg) 80%);
-  }
-  @media (prefers-color-scheme: dark) {
-    .aura span { opacity: .28; }
-    .aura .a2 { opacity: .16; }
-  }
-
-  main, footer { position: relative; z-index: 1; }
-
-  /* ---------- Breadcrumb ---------- */
-  .crumbs {
-    padding-top: 28px;
-    font-size: 14px;
-    color: var(--faint);
-  }
-  .crumbs ol { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; }
-  .crumbs li + li::before { content: "/"; margin-right: 8px; }
-  .crumbs a { display: inline-flex; align-items: center; gap: 8px; color: var(--text); font-weight: 500; }
-  .crumbs a i {
-    width: 18px;
-    height: 18px;
-    border-radius: 5px;
-    background: linear-gradient(135deg, var(--brand-a), var(--brand-b) 50%, var(--brand-c));
-  }
-
-  /* ---------- App header ---------- */
-  .app-head {
-    display: grid;
-    grid-template-columns: auto minmax(0, 1fr);
-    gap: clamp(20px, 4vw, 40px);
-    align-items: center;
-    padding: clamp(40px, 7vw, 72px) 0 clamp(28px, 4vw, 40px);
-  }
-  .app-icon {
-    width: clamp(112px, 18vw, 168px);
-    aspect-ratio: 1;
-    border-radius: 22.5%;
-    overflow: hidden;
-    box-shadow: 0 24px 48px -24px rgba(106, 90, 224, .55), 0 0 0 1px var(--line);
-  }
-  .app-icon img { width: 100%; height: 100%; display: block; }
-  .status {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    font-size: 12px;
-    font-weight: 500;
-    padding: 5px 11px;
-    border-radius: 999px;
-    background: var(--chip);
-    color: var(--muted);
-    margin-bottom: 12px;
-  }
-  .status i {
-    width: 6px;
-    height: 6px;
-    border-radius: 50%;
-    background: var(--accent);
-    animation: pulse 2.2s infinite;
-  }
-  @keyframes pulse {
-    0%   { box-shadow: 0 0 0 0 rgba(106, 90, 224, .5); }
-    70%  { box-shadow: 0 0 0 7px rgba(106, 90, 224, 0); }
-    100% { box-shadow: 0 0 0 0 rgba(106, 90, 224, 0); }
-  }
-  h1 {
-    font-size: clamp(40px, 7vw, 64px);
-    font-weight: 500;
-    line-height: 1;
-    letter-spacing: -0.045em;
-  }
-  .subtitle {
-    margin-top: 8px;
-    font-size: clamp(18px, 2.4vw, 22px);
-    color: var(--muted);
-    letter-spacing: -0.015em;
-  }
-  .by { margin-top: 6px; font-size: 15px; color: var(--accent); font-weight: 500; }
-  .by a:hover { text-decoration: underline; }
-
-  .stores {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-top: 22px;
-  }
-  .store {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    padding: 9px 18px 9px 14px;
-    border-radius: 14px;
-    background: var(--text);
-    color: var(--bg);
-    line-height: 1.15;
-    transition: transform .2s, box-shadow .2s;
-  }
-  .store:hover { transform: translateY(-1px); box-shadow: 0 10px 30px -12px rgba(106, 90, 224, .7); }
-  .store svg { width: 24px; height: 24px; flex: none; }
-  .store small { display: block; font-size: 10px; letter-spacing: .04em; opacity: .75; }
-  .store strong { display: block; font-size: 16px; font-weight: 500; letter-spacing: -0.01em; white-space: nowrap; }
-  .store-note { margin-top: 10px; font-size: 13px; color: var(--faint); }
-
-  /* ---------- Info strip (App Store style) ---------- */
-  .facts {
-    display: grid;
-    grid-template-columns: repeat(6, minmax(0, 1fr));
-    border-top: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
-    padding: 18px 0;
-  }
-  .fact {
-    text-align: center;
-    padding: 0 10px;
-    min-width: 0;
-  }
-  .fact + .fact { border-left: 1px solid var(--line); }
-  .fact dt {
-    font-family: var(--mono);
-    font-size: 11px;
-    letter-spacing: .08em;
-    text-transform: uppercase;
-    color: var(--faint);
-  }
-  .fact dd:first-of-type {
-    margin-top: 4px;
-    font-size: 20px;
-    font-weight: 600;
-    letter-spacing: -0.02em;
-    color: var(--muted);
-  }
-  .fact dd + dd { font-size: 13px; color: var(--faint); }
-
-  /* ---------- Sections ---------- */
-  .section { padding: clamp(48px, 7vw, 88px) 0 0; }
-  .label {
-    font-family: var(--mono);
-    font-size: 12px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--faint);
-    margin-bottom: 12px;
-  }
-  h2 {
-    font-size: clamp(28px, 4vw, 40px);
-    font-weight: 500;
-    letter-spacing: -0.035em;
-    line-height: 1.12;
-  }
-  .section-head { margin-bottom: 32px; max-width: 720px; }
-  .section-head p { margin-top: 12px; color: var(--muted); }
-  h3 {
-    font-size: 18px;
-    font-weight: 500;
-    letter-spacing: -0.015em;
-    line-height: 1.3;
-  }
-
-  /* ---------- Stamp showcase ---------- */
-  .showcase {
-    display: grid;
-    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
-    gap: clamp(24px, 4vw, 48px);
-    align-items: center;
-  }
-  .photo {
-    margin: 0;
-    border-radius: 22px;
-    overflow: hidden;
-    box-shadow: 0 30px 60px -32px rgba(14, 14, 17, .45);
-  }
-  .photo img { display: block; width: 100%; height: auto; }
-
-  /* ---------- Screenshots ---------- */
-  .shots {
-    display: flex;
-    gap: 16px;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    margin: 0 calc(-1 * var(--gutter));
-    padding: 4px var(--gutter) 20px;
-    scroll-padding-inline: var(--gutter);
-    scrollbar-width: thin;
-  }
-  .shot {
-    flex: 0 0 auto;
-    width: clamp(190px, 24vw, 250px);
-    margin: 0;
-    scroll-snap-align: start;
-    border-radius: 26px;
-    overflow: hidden;
-    background: var(--surface);
-    border: 1px solid var(--line);
-    box-shadow: 0 22px 44px -30px rgba(14, 14, 17, .5);
-  }
-  .shot img, .shot video { display: block; width: 100%; height: auto; aspect-ratio: 598 / 1300; object-fit: cover; }
-  .shots-note { margin-top: 4px; color: var(--muted); font-size: 14px; }
-
-  .legend { list-style: none; display: grid; gap: 14px; }
-  .legend li { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 12px; align-items: start; }
-  .legend i {
-    width: 28px;
-    height: 28px;
-    border-radius: 9px;
-    display: grid;
-    place-items: center;
-    background: var(--accent-soft);
-    color: var(--accent);
-    font-style: normal;
-    font-family: var(--mono);
-    font-size: 12px;
-    font-weight: 500;
-  }
-  .legend strong { font-weight: 500; }
-  .legend p { color: var(--muted); font-size: 15px; }
-
-  /* ---------- Description ---------- */
-  .about {
-    display: grid;
-    grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
-    gap: clamp(24px, 5vw, 64px);
-  }
-  .prose p + p { margin-top: 16px; }
-  .prose p { color: var(--muted); }
-  .prose p:first-child { color: var(--text); font-size: clamp(18px, 2vw, 20px); letter-spacing: -0.01em; }
-  .aside {
-    align-self: start;
-    border: 1px solid var(--line);
-    border-radius: 22px;
-    background: var(--surface);
-    padding: 24px;
-  }
-  .aside h3 { margin-bottom: 12px; }
-  .aside ul { list-style: none; display: grid; gap: 10px; }
-  .aside li { display: flex; gap: 10px; color: var(--muted); font-size: 15px; }
-  .aside li::before {
-    content: "";
-    flex: none;
-    width: 16px;
-    height: 16px;
-    margin-top: 4px;
-    border-radius: 50%;
-    background: var(--accent-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2 7 10.5l4.5-5' fill='none' stroke='%236a5ae0' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 16px no-repeat;
-  }
-
-  /* ---------- Features ---------- */
-  .grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 14px;
-  }
-  .tile {
-    border: 1px solid var(--line);
-    border-radius: 22px;
-    background: var(--surface);
-    padding: 22px 22px 24px;
-    transition: transform .4s cubic-bezier(.2,.8,.2,1), box-shadow .4s;
-  }
-  .tile:hover { transform: translateY(-3px); box-shadow: 0 24px 48px -32px rgba(14, 14, 17, .35); }
-  .tile .glyph {
-    width: 40px;
-    height: 40px;
-    border-radius: 12px;
-    display: grid;
-    place-items: center;
-    background: var(--accent-soft);
-    color: var(--accent);
-    margin-bottom: 16px;
-  }
-  .tile .glyph svg { width: 22px; height: 22px; }
-  .tile p { margin-top: 6px; color: var(--muted); font-size: 15px; }
-  .pro {
-    display: inline-block;
-    vertical-align: 2px;
-    margin-left: 6px;
-    padding: 1px 7px;
-    border-radius: 6px;
-    font-size: 10px;
-    font-weight: 600;
-    letter-spacing: .06em;
-    color: #3a2a00;
-    background: linear-gradient(135deg, #ffe58a, #ffc933 60%, #f0a500);
-  }
-
-  /* ---------- Use cases ---------- */
-  .uses {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 14px;
-    list-style: none;
-  }
-  .uses li {
-    border-radius: 20px;
-    background: var(--chip);
-    padding: 20px;
-  }
-  .uses h3 { font-size: 16px; }
-  .uses p { margin-top: 6px; color: var(--muted); font-size: 14px; line-height: 1.55; }
-
-  /* ---------- Steps ---------- */
-  .steps {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 14px;
-    list-style: none;
-    counter-reset: step;
-  }
-  .steps li {
-    counter-increment: step;
-    border-top: 1px solid var(--line);
-    padding-top: 18px;
-  }
-  .steps li::before {
-    content: "0" counter(step);
-    display: block;
-    font-family: var(--mono);
-    font-size: 13px;
-    color: var(--accent);
-    margin-bottom: 10px;
-  }
-  .steps p { margin-top: 6px; color: var(--muted); font-size: 15px; }
-
-  /* ---------- Privacy ---------- */
-  .privacy {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 14px;
-  }
-  .privacy .tile { padding: 20px; }
-  .privacy .tile p { font-size: 14px; }
-  .privacy-note { margin-top: 18px; font-size: 15px; color: var(--muted); }
-
-  /* ---------- What's new ---------- */
-  .news {
-    border: 1px solid var(--line);
-    border-radius: 22px;
-    background: var(--surface);
-    padding: 24px;
-  }
-  .news-top {
-    display: flex;
-    justify-content: space-between;
-    gap: 12px;
-    flex-wrap: wrap;
-    font-size: 14px;
-    color: var(--faint);
-    margin-bottom: 8px;
-  }
-  .news-top strong { color: var(--text); font-weight: 500; font-size: 16px; }
-  .news p { color: var(--muted); font-size: 15px; }
-
-  /* ---------- Information ---------- */
-  .info {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    border-top: 1px solid var(--line);
-  }
-  .info div {
-    padding: 16px 16px 16px 0;
-    border-bottom: 1px solid var(--line);
-  }
-  .info dt { font-size: 13px; color: var(--faint); }
-  .info dd { margin-top: 2px; font-size: 15px; }
-
-  /* ---------- FAQ ---------- */
-  .faq { display: grid; gap: 8px; max-width: 820px; }
-  .faq details {
-    border: 1px solid var(--line);
-    border-radius: 18px;
-    background: var(--surface);
-  }
-  .faq summary {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 16px;
-    padding: 18px 20px;
-    cursor: pointer;
-    list-style: none;
-    font-weight: 500;
-    letter-spacing: -0.01em;
-  }
-  .faq summary::-webkit-details-marker { display: none; }
-  .faq summary::after {
-    content: "";
-    flex: none;
-    width: 10px;
-    height: 10px;
-    border-right: 1.6px solid var(--faint);
-    border-bottom: 1.6px solid var(--faint);
-    transform: translateY(-3px) rotate(45deg);
-    transition: transform .25s;
-  }
-  .faq details[open] summary::after { transform: translateY(2px) rotate(-135deg); }
-  .faq details p { padding: 0 20px 20px; color: var(--muted); font-size: 16px; }
-
-  /* ---------- Contact band ---------- */
-  .band {
-    border-radius: var(--radius);
-    padding: clamp(36px, 6vw, 64px) clamp(24px, 6vw, 64px);
-    text-align: center;
-    background: var(--surface);
-    border: 1px solid var(--line);
-  }
-  .band p { margin: 12px auto 26px; max-width: 460px; color: var(--muted); }
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    height: 48px;
-    padding: 0 24px;
-    border-radius: 999px;
-    font-size: 15px;
-    font-weight: 500;
-    background: var(--text);
-    color: var(--bg);
-    transition: transform .2s, box-shadow .2s;
-  }
-  .btn:hover { transform: translateY(-1px); box-shadow: 0 10px 30px -14px rgba(106, 90, 224, .7); }
-
-  /* ---------- Footer ---------- */
-  footer { padding: clamp(56px, 8vw, 88px) 0 48px; }
-  .foot {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 16px;
-    flex-wrap: wrap;
-    padding-top: 28px;
-    border-top: 1px solid var(--line);
-    font-size: 14px;
-    color: var(--faint);
-  }
-  .foot-links { display: flex; flex-wrap: wrap; gap: 22px; }
-  .foot-links a:hover { color: var(--text); }
-
-  /* ---------- Reveal (only when JS runs, so the page reads fine without it) ---------- */
-  .js .reveal {
-    opacity: 0;
-    translate: 0 18px;
-    transition: opacity .8s ease, translate .8s cubic-bezier(.2,.8,.2,1);
-  }
-  .js .reveal.in { opacity: 1; translate: 0 0; }
-
-  /* ---------- Responsive ---------- */
-  @media (max-width: 900px) {
-    .facts { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 18px; }
-    .fact:nth-child(4) { border-left: 0; }
-    .showcase, .about { grid-template-columns: minmax(0, 1fr); }
-    .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .uses, .privacy { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .info { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  }
-  @media (max-width: 600px) {
-    body { font-size: 16px; }
-    .app-head { grid-template-columns: minmax(0, 1fr); }
-    .store { flex: 1 1 0; justify-content: center; padding: 9px 12px; }
-    .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .fact:nth-child(odd) { border-left: 0; }
-    .fact:nth-child(4) { border-left: 1px solid var(--line); }
-    .grid, .uses, .steps, .privacy { grid-template-columns: minmax(0, 1fr); }
-    .info { grid-template-columns: minmax(0, 1fr); }
-    .aura span { filter: blur(70px); }
-    .aura .a1 { width: 300px; height: 300px; }
-    .aura .a2 { width: 260px; height: 260px; }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after { animation: none !important; transition: none !important; }
-    .js .reveal { opacity: 1; translate: 0 0; }
-  }
-</style>
-<script>document.documentElement.classList.add('js');</script>
-</head>
-<body>
-
-<div class="aura" aria-hidden="true"><span class="a1"></span><span class="a2"></span></div>
-
-<main>
-  <div class="wrap">
-
-    <nav class="crumbs" aria-label="Breadcrumb">
-      <ol>
-        <li><a href="../"><i></i>Butter Paper Labs</a></li>
-        <li aria-current="page">PinCam</li>
-      </ol>
-    </nav>
-
-    <!-- ===== App header ===== -->
-    <header class="app-head">
-      <div class="app-icon">
-        <img src="../assets/pincam-icon-512.png" alt="PinCam GPS camera app icon" width="168" height="168">
-      </div>
-      <div>
-        <span class="status"><i></i>Now on the App Store. Android next.</span>
-        <h1>PinCam</h1>
-        <p class="subtitle">GPS Camera &amp; Timestamp. Job site photo proof.</p>
-        <p class="by"><a href="../">Butter Paper Labs</a></p>
-        <div class="stores">
-          <a class="store" href="https://apps.apple.com/app/id6824269525" aria-label="Download PinCam on the App Store">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.03-2.6 2.13-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.12.94-3.93.94-.81 0-2.06-.92-3.39-.89-1.74.03-3.35 1.01-4.25 2.57-1.81 3.14-.46 7.79 1.3 10.34.86 1.25 1.89 2.65 3.24 2.6 1.3-.05 1.79-.84 3.36-.84 1.57 0 2.01.84 3.38.82 1.4-.02 2.28-1.27 3.13-2.52.99-1.45 1.4-2.85 1.42-2.92-.03-.01-2.72-1.04-2.75-4.15zM13.8 4.9c.71-.87 1.2-2.07 1.07-3.27-1.03.04-2.28.69-3.02 1.55-.66.77-1.24 2-1.09 3.18 1.15.09 2.32-.58 3.04-1.46z"/></svg>
-            <span><small>Download on the</small><strong>App Store</strong></span>
-          </a>
-        </div>
-        <p class="store-note">Free, with optional PinCam Pro. No account needed.</p>
-      </div>
-    </header>
-
-    <!-- ===== Info strip ===== -->
-    <dl class="facts" aria-label="PinCam at a glance">
-      <div class="fact"><dt>Price</dt><dd>Free</dd><dd>No sign up</dd></div>
-      <div class="fact"><dt>Category</dt><dd>Photo</dd><dd>Photo &amp; Video</dd></div>
-      <div class="fact"><dt>Platforms</dt><dd>iOS</dd><dd>Android next</dd></div>
-      <div class="fact"><dt>Languages</dt><dd>10</dd><dd>Incl. Hindi and Thai</dd></div>
-      <div class="fact"><dt>Works offline</dt><dd>Yes</dd><dd>GPS needs no data</dd></div>
-      <div class="fact"><dt>Developer</dt><dd>BPL</dd><dd>Butter Paper Labs</dd></div>
-    </dl>
-
-    <!-- ===== Screenshots (from the App Store set, design/store/ in the PinCam repo) ===== -->
-    <section class="section" id="screenshots" aria-labelledby="screenshots-title">
-      <div class="section-head reveal">
-        <p class="label">Preview</p>
-        <h2 id="screenshots-title">See it on an iPhone.</h2>
-      </div>
-      <div class="shots reveal">
-        <figure class="shot"><video src="../assets/pincam/preview.mp4" poster="../assets/pincam/preview-poster.jpg" controls muted playsinline preload="none" width="444" height="960" aria-label="App preview: a stamped photo, a company name added, a saved site picked, the gallery and a video"></video></figure>
-        <figure class="shot"><img src="../assets/pincam/01-stamp.jpg" alt="Photo proof, stamped on the spot: the viewfinder with the stamp and a note" width="598" height="1300" loading="lazy"></figure>
-        <figure class="shot"><img src="../assets/pincam/02-branding.jpg" alt="Your company’s name and logo, with PinCam Pro: the stamp sheet" width="598" height="1300" loading="lazy"></figure>
-        <figure class="shot"><img src="../assets/pincam/03-sites.jpg" alt="Every site in its own folder: the gallery grouped by saved site" width="598" height="1300" loading="lazy"></figure>
-        <figure class="shot"><img src="../assets/pincam/04-locations.jpg" alt="Save each site once: the saved locations sheet" width="598" height="1300" loading="lazy"></figure>
-        <figure class="shot"><img src="../assets/pincam/05-video.jpg" alt="Video, stamped too: recording a 16:9 clip" width="598" height="1300" loading="lazy"></figure>
-        <figure class="shot"><img src="../assets/pincam/06-languages.jpg" alt="Speaks your language: the viewfinder and stamp in Hindi" width="598" height="1300" loading="lazy"></figure>
-      </div>
-      <p class="shots-note">Drawn from the app itself, with sample data.</p>
-    </section>
-
-    <!-- ===== Stamp showcase ===== -->
-    <section class="section" id="stamp" aria-labelledby="stamp-title">
-      <div class="section-head reveal">
-        <p class="label">The stamp</p>
-        <h2 id="stamp-title">Where, when and what it was like. On every photo.</h2>
-        <p>Point, shoot, done. PinCam draws the stamp onto the photo itself, not a screenshot of the screen, so the proof travels with the picture wherever you send it.</p>
-      </div>
-
-      <div class="showcase">
-        <figure class="photo reveal">
-          <img src="../assets/pincam/stamped-photo.jpg" alt="A bridge construction site photo stamped by PinCam with the address in Mission Bay, San Francisco, GPS coordinates, a map, the time, the temperature and the note Pier 3, rebar check" width="1050" height="1400" loading="lazy">
-        </figure>
-
-        <ul class="legend reveal">
-          <li><i>01</i><div><strong>Address, or your saved site</strong><p>Street, area, city and postcode, looked up for you. At a saved site, its own address lines instead.</p></div></li>
-          <li><i>02</i><div><strong>GPS coordinates and altitude</strong><p>Latitude and longitude in decimal or degrees, minutes and seconds, with height above sea level and GPS accuracy.</p></div></li>
-          <li><i>03</i><div><strong>A map of the spot</strong><p>A snapshot of where you stand, with a pin. Terrain, satellite and hybrid styles with PinCam Pro.</p></div></li>
-          <li><i>04</i><div><strong>Date, time and direction</strong><p>When it was taken and which way the camera faced, from a true north compass.</p></div></li>
-          <li><i>05</i><div><strong>Your note</strong><p>One line of your own, like a job number or "Block C, 3rd floor".</p></div></li>
-          <li><i>06</i><div><strong>Weather</strong><p>The temperature at that moment, from MET Norway. Wind and humidity with PinCam Pro.</p></div></li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ===== About ===== -->
-    <section class="section" id="about" aria-labelledby="about-title">
-      <div class="section-head reveal">
-        <p class="label">About this app</p>
-        <h2 id="about-title">A GPS camera that remembers the place for you.</h2>
-      </div>
-      <div class="about">
-        <div class="prose reveal">
-          <p>PinCam is a GPS camera for people who send photos as proof of their work. Every photo and video is stamped with where and when it was taken: the address, GPS coordinates, a small map, the date and time, and, if you want them, altitude, GPS accuracy, compass heading, the weather and a note of your own. Then it files the photo under the job site, city and area, so you can find it again in seconds.</p>
-          <p>We built it for contractors, inspectors, surveyors, installers and field teams, who all get asked the same two questions about a photo: where was this, and when? PinCam answers both on the picture itself, so a report, a client or a colleague never needs a separate map pin or a note on paper.</p>
-          <p>Save a job site once, with a pin on the map, a radius and its own address lines, and pick it when you arrive. Photos taken there carry the site's address lines and land in its own folder in the gallery. Add your company's name and logo to the stamp with PinCam Pro, and every photo looks like it came from you.</p>
-          <p>It is a proper camera, too. The shutter never waits for GPS, so you never miss a shot, and the stamp you see on the viewfinder is exactly the stamp you get. Tap to focus, slide to brighten, switch between 0.5×, 1×, 2× and 4×, shoot in 4:3, 3:2, 16:9 or square, line things up with a grid and a level, and switch to Video to get clips with the stamp burned in.</p>
-          <p>Lost signal on a site or a mountain road? PinCam keeps going. GPS works without mobile data, so the photo is still stamped with coordinates, date and time, and the gallery fills in the address the moment you are back online. The location is also saved inside the photo's EXIF data, so Google Photos, Apple Photos and mapping tools can place it on a map.</p>
-          <p>And it is private by design. There is no account to create. Your photos stay on your phone and go only where you choose to share them. PinCam uses your location only while the camera is open, never in the background. It speaks English, Hindi, Spanish, French, Portuguese, Russian, Korean, Vietnamese, Indonesian and Thai, stamp included.</p>
-        </div>
-        <aside class="aside reveal" aria-labelledby="highlights-title">
-          <h3 id="highlights-title">Highlights</h3>
-          <ul>
-            <li>Address, GPS coordinates and map on every photo</li>
-            <li>Date and time on every photo and video</li>
-            <li>A note on the stamp, like a job number</li>
-            <li>Saved job sites with their own folder</li>
-            <li>Video with the stamp burned in</li>
-            <li>Altitude, accuracy and compass heading</li>
-            <li>Works offline</li>
-            <li>GPS location saved in EXIF</li>
-            <li>Your company name and logo with Pro</li>
-            <li>No account, no sign in</li>
-            <li>Ten languages</li>
-          </ul>
-        </aside>
-      </div>
-    </section>
-
-    <!-- ===== Features ===== -->
-    <section class="section" id="features" aria-labelledby="features-title">
-      <div class="section-head reveal">
-        <p class="label">Features</p>
-        <h2 id="features-title">Everything a photo proof camera should do, done properly.</h2>
-      </div>
-      <div class="grid">
-        <article class="tile reveal">
-          <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
-          <h3>Address and GPS coordinates</h3>
-          <p>The street address, latitude and longitude, altitude and GPS accuracy, updated live as you walk.</p>
-        </article>
-        <article class="tile reveal">
-          <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
-          <h3>Date and time stamp</h3>
-          <p>The exact date and time on the photo and in its metadata. Made for progress reports and proof of visit.</p>
-        </article>
-        <article class="tile reveal">
-          <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16z"/><path d="m13.5 6.5 4 4"/></svg></div>
-          <h3>A note on every photo</h3>
-          <p>One line of your own under the address: a job number, a block, a floor, a defect.</p>
-        </article>
-        <article class="tile reveal">
-          <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V8l7-4 7 4v13"/><path d="M9 21v-6h6v6"/></svg></div>
-          <h3>Saved job sites</h3>
-          <p>Save a site once with its own address lines. Its photos get their own folder. One free, unlimited with Pro.</p>
-        </article>
-        <article class="tile reveal">
-          <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3z"/></svg></div>
-          <h3>Video, stamped too</h3>
-          <p>Record clips with the stamp burned in and the location in the file. 1080p free, 4K with Pro.</p>
-        </article>
-        <article class="tile reveal">
-          <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg></div>
-          <h3>Map on every photo</h3>
-          <p>A Google map snapshot of your exact spot, with a pin. Terrain, satellite and hybrid with Pro.</p>
-        </article>
-        <article class="tile reveal">
-          <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></div>
-          <h3>True north compass</h3>
-          <p>See which way the camera points, like "45° NE", corrected from magnetic to true north.</p>
-        </article>
-        <article class="tile reveal">
-          <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.6-8A6 6 0 0 1 18 9.5a3.5 3.5 0 0 1-.5 8.5z"/></svg></div>
-          <h3>Weather on the stamp</h3>
-          <p>The temperature from MET Norway, in °C or °F. Wind and humidity with Pro.</p>
-        </article>
-        <article class="tile reveal">
-          <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
-          <h3>Gallery sorted by site</h3>
-          <p>Photos are grouped by saved site, then city and area, automatically. Share or delete several at once.</p>
-        </article>
-        <article class="tile reveal">
-          <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.5a15 15 0 0 1 20 0M5.5 12a10 10 0 0 1 13 0M9 15.5a5 5 0 0 1 6 0"/><path d="M3 3l18 18"/></svg></div>
-          <h3>Works offline</h3>
-          <p>No signal? Photos are still stamped with coordinates, date and time. Addresses arrive when you reconnect.</p>
-        </article>
-        <article class="tile reveal">
-          <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></div>
-          <h3>Geotagged EXIF</h3>
-          <p>GPS position, altitude, direction and time are written into the file, so the location survives any app.</p>
-        </article>
-        <article class="tile reveal">
-          <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 15h18"/></svg></div>
-          <h3>Two stamp layouts</h3>
-          <p>On the photo as a translucent card, or below it in a solid strip, so your subject is never covered.</p>
-        </article>
-        <article class="tile reveal">
-          <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-          <h3>A real camera</h3>
-          <p>Tap to focus, slide to brighten, 0.5× to 4× zoom, grid and level, self timer, flash and four photo shapes.</p>
-        </article>
-        <article class="tile reveal">
-          <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
-          <h3>Speaks your language</h3>
-          <p>English, Hindi, Spanish, French, Portuguese, Russian, Korean, Vietnamese, Indonesian and Thai, on the stamp too.</p>
-        </article>
-        <article class="tile reveal">
-          <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 7v5c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V7z"/><path d="m9 12 2 2 4-4"/></svg></div>
-          <h3>Your company name and logo<span class="pro">PRO</span></h3>
-          <p>Brand every photo with your company’s name above the address and your own logo on the badge.</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- ===== Use cases ===== -->
-    <section class="section" id="uses" aria-labelledby="uses-title">
-      <div class="section-head reveal">
-        <p class="label">Made for</p>
-        <h2 id="uses-title">Proof of where and when, for the work you do in the field.</h2>
-      </div>
-      <ul class="uses">
-        <li class="reveal"><h3>Construction and site progress</h3><p>Daily site photos with the location, date and time on them. Progress reports that answer the questions before they are asked.</p></li>
-        <li class="reveal"><h3>Inspections and field service</h3><p>Show exactly where a meter, pole, pipe or panel was checked and when the visit happened.</p></li>
-        <li class="reveal"><h3>Real estate and property</h3><p>Listing and survey photos with the address on every frame. No more mixing up two flats on the same street.</p></li>
-        <li class="reveal"><h3>Delivery and proof of visit</h3><p>A geotagged, time stamped photo is the simplest proof that the job was done, at the right place.</p></li>
-        <li class="reveal"><h3>Surveys, farming and NGOs</h3><p>Plot photos, crop checks and community visits with coordinates and altitude, even far from a network.</p></li>
-        <li class="reveal"><h3>Insurance and claims</h3><p>Document damage with the address, time and weather that day, all in one photo.</p></li>
-        <li class="reveal"><h3>Travel and road trips</h3><p>Every photo remembers the town, the street, the altitude and the weather. Your trip, sorted by city.</p></li>
-        <li class="reveal"><h3>Hiking and outdoors</h3><p>Trailheads, summits and campsites with GPS coordinates and height above sea level.</p></li>
-      </ul>
-    </section>
-
-    <!-- ===== How it works ===== -->
-    <section class="section" id="how" aria-labelledby="how-title">
-      <div class="section-head reveal">
-        <p class="label">How it works</p>
-        <h2 id="how-title">Add location and time to photos in three steps.</h2>
-      </div>
-      <ol class="steps">
-        <li class="reveal"><h3>Open PinCam</h3><p>Allow the camera and location. The map, address and time appear live on the viewfinder.</p></li>
-        <li class="reveal"><h3>Set up your stamp</h3><p>Long press the stamp to choose what shows and add a note. Save your job site once, and pick it when you arrive.</p></li>
-        <li class="reveal"><h3>Shoot and share</h3><p>Stamped photos and videos save to a PinCam album and to the site’s folder in the app, ready to send on WhatsApp, email or anywhere.</p></li>
-      </ol>
-    </section>
-
-    <!-- ===== Privacy ===== -->
-    <section class="section" id="privacy" aria-labelledby="privacy-title">
-      <div class="section-head reveal">
-        <p class="label">App privacy</p>
-        <h2 id="privacy-title">Your photos are yours.</h2>
-      </div>
-      <div class="privacy">
-        <div class="tile reveal"><h3>No account</h3><p>No sign up, no sign in, no profile. Open the app and shoot.</p></div>
-        <div class="tile reveal"><h3>Stays on your phone</h3><p>Photos, their locations and your settings are kept on your device. We have no servers to send them to.</p></div>
-        <div class="tile reveal"><h3>Location only while open</h3><p>PinCam reads GPS only while the camera is on screen. Never in the background.</p></div>
-        <div class="tile reveal"><h3>You choose what to share</h3><p>A photo leaves your phone only when you tap Share and pick where it goes.</p></div>
-      </div>
-      <p class="privacy-note reveal">The details, including the few services PinCam talks to for maps, addresses, weather and ads, are in the <a href="privacy/">PinCam privacy policy</a>.</p>
-    </section>
-
-    <!-- ===== What's new ===== -->
-    <section class="section" id="whats-new" aria-labelledby="new-title">
-      <div class="section-head reveal">
-        <p class="label">What's new</p>
-        <h2 id="new-title">Version history</h2>
-      </div>
-      <div class="news reveal">
-        <div class="news-top"><strong>Version 1.0</strong><span>4 November 2026</span></div>
-        <p>The first release of PinCam: photos and videos stamped with the address, GPS coordinates, a map, the date, time and weather; a note line; saved job sites; a gallery sorted by site, city and area; offline support; ten languages; and PinCam Pro, with your company name and logo.</p>
-      </div>
-    </section>
-
-    <!-- ===== Information ===== -->
-    <section class="section" id="information" aria-labelledby="info-title">
-      <div class="section-head reveal">
-        <p class="label">Information</p>
-        <h2 id="info-title">The details</h2>
-      </div>
-      <dl class="info reveal">
-        <div><dt>Download</dt><dd><a href="https://apps.apple.com/app/id6824269525">PinCam on the App Store</a></dd></div>
-        <div><dt>Developer</dt><dd><a href="../">Butter Paper Labs</a></dd></div>
-        <div><dt>Category</dt><dd>Photo &amp; Video, Business</dd></div>
-        <div><dt>Price</dt><dd>Free</dd></div>
-        <div><dt>iPhone</dt><dd>Requires iOS 16.0 or later</dd></div>
-        <div><dt>Android</dt><dd>Coming next</dd></div>
-        <div><dt>Languages</dt><dd>English, Hindi, French, Russian, Korean, Portuguese (Brazil), Vietnamese, Indonesian, Spanish and Thai</dd></div>
-        <div><dt>In-app purchases</dt><dd>PinCam Pro: monthly, yearly with a 7-day free trial, or lifetime</dd></div>
-        <div><dt>Privacy policy</dt><dd><a href="privacy/">Read the policy</a></dd></div>
-        <div><dt>Licenses</dt><dd><a href="licenses/">Open source notices</a></dd></div>
-        <div><dt>Support</dt><dd><a href="mailto:butterpaperlabs@gmail.com?subject=PinCam">butterpaperlabs@gmail.com</a></dd></div>
-        <div><dt>Weather data</dt><dd>MET Norway, CC BY 4.0</dd></div>
-        <div><dt>Copyright</dt><dd>© <span class="year">2026</span> Butter Paper Labs</dd></div>
-      </dl>
-    </section>
-
-    <!-- ===== FAQ (keep in sync with the FAQPage JSON-LD above) ===== -->
-    <section class="section" id="faq" aria-labelledby="faq-title">
-      <div class="section-head reveal">
-        <p class="label">Questions</p>
-        <h2 id="faq-title">Frequently asked questions</h2>
-      </div>
-      <div class="faq reveal">
-        <details>
-          <summary>What is PinCam?</summary>
-          <p>PinCam is a GPS camera for iPhone, with Android to follow. Every photo and video you take is stamped with the address, GPS coordinates, a small map, the date and time, and, if you like, altitude, GPS accuracy, compass heading, the weather and a note of your own. Photos are then sorted by saved job site, city and area inside the app.</p>
-        </details>
-        <details>
-          <summary>Is PinCam free?</summary>
-          <p>Yes. Everything a location and time stamp needs is free: the stamp, the note, one saved site, 8 MP photos and 1080p video. A small banner shows in the gallery, never on the camera. Quality extras such as satellite maps, 48 MP photos and 4K video can be unlocked for 2 hours by watching a short video, or for good with PinCam Pro. Your company name and logo and unlimited saved sites come with PinCam Pro: monthly, yearly with a 7-day free trial, or a one-time lifetime purchase.</p>
-        </details>
-        <details>
-          <summary>Can I save my job sites?</summary>
-          <p>Yes. Save a site once with a pin on the map, a radius and its own address lines, and pick it when you arrive. Photos taken there carry those address lines and are filed under the site's name. One saved site is free; PinCam Pro saves as many as you need.</p>
-        </details>
-        <details>
-          <summary>Does PinCam stamp videos too?</summary>
-          <p>Yes. Switch to Video and the stamp is burned into the clip, frozen at the moment you started recording, with the location also written into the file. 1080p is free; 1080p at 60 fps and 4K come with PinCam Pro.</p>
-        </details>
-        <details>
-          <summary>Does PinCam work without internet?</summary>
-          <p>Yes. GPS works without a data connection, so offline photos are still stamped with coordinates, date and time. The map shows when its tiles are already cached, and the gallery looks up the address and files the photo by city as soon as you are back online.</p>
-        </details>
-        <details>
-          <summary>Does PinCam save the location in the photo's EXIF data?</summary>
-          <p>Yes. Besides the visible stamp, PinCam writes GPS latitude, longitude, altitude, the camera's direction and the time into the photo's EXIF metadata, so Google Photos, Apple Photos and mapping tools can place it on a map.</p>
-        </details>
-        <details>
-          <summary>Can I choose what appears on the stamp?</summary>
-          <p>Yes. Switch the map, address, coordinates, altitude, GPS accuracy, date and time, compass heading and weather on or off, and add a one-line note such as a job number. Pick metric or imperial units, Celsius or Fahrenheit, decimal or degrees-minutes-seconds coordinates, and place the stamp on the photo or in a strip below it.</p>
-        </details>
-        <details>
-          <summary>Can I add my company logo to the stamp?</summary>
-          <p>Yes, with PinCam Pro. Add your company's name above the address and your own logo to the badge on every photo. It is made for site reports, inspections and client work.</p>
-        </details>
-        <details>
-          <summary>Does PinCam track my location in the background?</summary>
-          <p>No. PinCam uses your location only while the camera is open on your screen. There is no account and your photos stay on your phone unless you choose to share them.</p>
-        </details>
-        <details>
-          <summary>Where can I download PinCam?</summary>
-          <p>PinCam is on the <a href="https://apps.apple.com/app/id6824269525">App Store</a> for iPhone, free to download, in most countries. It is not currently available in the EU or China mainland. Android comes next, on Google Play.</p>
-        </details>
-      </div>
-    </section>
-
-    <!-- ===== Download band ===== -->
-    <section class="section" id="download" aria-labelledby="download-title">
-      <div class="band reveal">
-        <h2 id="download-title">Get PinCam on your iPhone.</h2>
-        <p>Free on the App Store, no account needed. On Android? <a href="mailto:butterpaperlabs@gmail.com?subject=Tell%20me%20when%20PinCam%20is%20on%20Android">Drop us a line</a> and we will tell you the day it lands on Google Play. Feedback and feature ideas are welcome too.</p>
-        <a class="btn" href="https://apps.apple.com/app/id6824269525">Download on the App Store</a>
-      </div>
-    </section>
-
-  </div>
-</main>
-
-<footer>
-  <div class="wrap">
-    <div class="foot">
-      <span>© <span class="year">2026</span> Butter Paper Labs. Made in India.</span>
-      <div class="foot-links">
-        <a href="../">Home</a>
-        <a href="../blog/">Blog</a>
-        <a href="privacy/">Privacy</a>
-        <a href="licenses/">Licenses</a>
-        <a href="mailto:butterpaperlabs@gmail.com">Contact</a>
-      </div>
-    </div>
-  </div>
-</footer>
-
-<script>
-  document.querySelectorAll('.year').forEach(el => el.textContent = new Date().getFullYear());
-
-  const items = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window) {
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((e, i) => {
-        if (e.isIntersecting) {
-          e.target.style.transitionDelay = (i * 60) + 'ms';
-          e.target.classList.add('in');
-          io.unobserve(e.target);
-        }
-      });
-    }, { threshold: 0.1 });
-    items.forEach(el => io.observe(el));
-  } else {
-    items.forEach(el => el.classList.add('in'));
-  }
-</script>
-</body>
-</html>
+footer:
+  - ["Licenses", "licenses/"]
+---
